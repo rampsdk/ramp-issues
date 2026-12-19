@@ -1,0 +1,58 @@
+name: Crash report
+description: The game, the client or the server closes or freezes
+labels: [crash]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Logs and dumps are what let us find a crash, please attach them.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What crashed
+      options:
+        - The game
+        - The server
+        - The launcher
+        - It froze (no crash window)
+    validations:
+      required: true
+  - type: textarea
+    id: when
+    attributes:
+      label: When it happens
+      description: What you were doing just before, and whether you can make it happen again.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If you can reproduce it.
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: version
+    attributes:
+      label: RAMP version
+      description: The version the server prints at start, or the commit you built.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The end of `ramp/ramp-client.log` (game folder) and/or of the server console. Remove anything private.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: dump
+    attributes:
+      label: Crash dump and other files
+      description: Server crash dumps are in the `crashes` folder next to the server. Zip the `.dmp` and drag it here, with any video or screenshot.
+  - type: textarea
+    id: system
+    attributes:
+      label: System
+      description: Windows version, CPU, GPU and driver version, RAM.

@@ -1,0 +1,65 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the report. Please search the existing issues first.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens
+      description: A clear description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Join the server
+        2. ...
+        3. See the problem
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Video or screenshots
+      description: Drag files here. A short video showing the problem helps a lot.
+  - type: dropdown
+    id: side
+    attributes:
+      label: Where
+      options:
+        - Client (in game)
+        - Server
+        - Scripting (Lua / C# / JS)
+        - Launcher
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RAMP version
+      description: The version the server prints at start, or the commit you built.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The relevant part of `ramp/ramp-client.log` (game folder) and/or the server console. Remove anything private.
+      render: text
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else
+      description: Resources installed, how often it happens, what you already tried.

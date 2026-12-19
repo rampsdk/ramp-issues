@@ -1,0 +1,21 @@
+name: Feature request
+description: Something RAMP does not do yet
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The problem this would solve, or what you want to build.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work
+      description: The API, command or behaviour you have in mind.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you use today
+      description: Any workaround you use now.
